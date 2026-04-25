@@ -1,0 +1,4 @@
+1. we  follow feature first approach
+if you want to remove a feature from the app simply remove the folder it shouldn't cause any effect on remaining app
+
+anything which is in core folder is shared in any features
